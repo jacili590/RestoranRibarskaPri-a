@@ -1,0 +1,223 @@
+body 
+{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+	background-image:url('slike//restoran.jpg');
+	background-size:cover;
+}
+
+header 
+{
+    background-image:url('slike//pozadine.jpg');
+	background-size:cover;
+	background-position:center;
+	background-repeat:no-repeat;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav 
+{
+	
+    background-color: #3c6382;
+    display: flex;
+    justify-content: center;
+	border:solid #0cc;
+	
+}
+
+nav a 
+{
+    color: white;
+    padding: 15px 20px;
+    text-decoration: none;
+}
+
+nav a:hover 
+{
+    background-color: #0a3d62;
+}
+
+
+div
+{
+	display:flex;
+}
+
+header {
+ 
+    background-size:cover;
+	background-repeat:no-repeat;
+    background-position: center;
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+    position: relative;
+}
+.kolona
+{
+	float:left;
+	dislay:block;
+	color:black;
+	width:100%;
+	
+
+}
+.menu , .rostilj,.pića
+{
+	dislay:block;
+	color:black;
+	width:33%;
+	background-image:url('slike//pozadina.png');
+	background-size:cover;
+	background-repeat:no-repeat;
+	background-position:center;
+	padding:20px;
+	margin:5px;
+	font-size:25px;
+	text-align:center;
+	border:solid #0cc;
+	justify-content:center;
+}
+
+
+main 
+{
+    width: 80%;
+    background: white;
+    padding: 20px;
+}
+
+aside 
+{
+	float:none;
+	dislay:flex;
+    width: 25%;
+    padding: 20px;
+	background-color:#004c99;
+	border:solid #0cc;
+}
+
+footer 
+{
+	position:fixed;
+	left:0;
+	bottom:0;
+	width:100%;
+    background-color: #0a3d62;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 5px;
+	height:30px;
+}
+h1
+{
+	font-size:60px;
+}
+h1 ,h2
+{
+    color: white;
+}
+h3
+{
+	color:black;
+	
+}
+h4
+{
+	color:red;
+}
+ul 
+{
+    list-style-type: none;
+    padding: 0;
+}
+
+li 
+{
+    padding: 8px 0;
+    border-bottom: 1px solid #ccc;
+}
+
+img
+{
+    width: 100%;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+.lijeva
+{
+	color:white;
+	display:block;
+	width:15%;
+	padding:20px;
+	margin:5px;
+	font-size:18px;
+	border:solid #0cc;
+	background-color:#004c99;
+}
+.sredina
+{
+	display:flex;
+	width:60%;
+	padding:20px;
+	margin:5px;
+	border:solid #00cccc;
+	background-color:#004c99;
+	color:white;
+	font-size:18px;
+}
+.paragraf
+{
+	display:flex;
+}
+.kolonaa
+{
+
+	display:block;
+	width: 75%;
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.85);
+}
+.kolonab
+{
+	width: 25%;
+    padding: 40px;
+	background: rgba(0, 70, 100, 0.85);
+    color: white;
+}
+input , textarea
+{
+	width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    margin-bottom: 15px;
+}
+ button 
+ {
+    padding: 10px 20px;
+    background: #0077aa;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+ button:hover
+{
+	background: #005f88;
+}
+.upit
+{
+	line-height: 1.8;
+}
+.hvala
+{
+	margin-top: 50px;
+    font-size: 18px;
+    background: rgba(255,255,255,0.1);
+    padding: 15px;
+    border-radius: 10px;
+}
